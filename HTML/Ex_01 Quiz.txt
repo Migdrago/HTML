@@ -1,0 +1,13 @@
+Ex_01: Quiz
+
+1.a
+2.b
+3.b
+4.b
+5.a
+6.c
+7.e
+
+Ex_02: Quiz
+
+El código esta mal ya que el cierre de la etiqueta head esta por debajo de la etiqueta de apertura de body, aparte la etiqueta de titulo esta en la zona de body por lo que esta mal ya que debería estar en head y el ultimo párrafo debería estar dentro del cuerpo en vez de fuera.
